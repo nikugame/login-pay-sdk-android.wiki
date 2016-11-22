@@ -41,7 +41,7 @@ JAVA游戏客户端接入
 ###2.1 工程导入
 将NKDemo项目中的assets目录下的文件复制到游戏项目的assets目录
 将NKSDK项目中的libs目录下的文件复制到游戏项目的libs目录 （也可以直接导入NKSDK项目，然后配置游戏项目依赖NKSDK项目即可）
-修改assets目录下的config.properties文件里的IAppPay_AppID为游戏自己的IAppPay_AppID
+修改assets目录下的config.properties文件里的IAppPay_AppID（爱贝支付）和Wechat_APPID（微信）
 ###2.2 配置AndroidManifest.xml
 在<application>标签中添加权限声明：
 ```
@@ -324,21 +324,21 @@ JAVA游戏客户端接入
    接口说明：
      初始化成功后才可以调用此接口。支付有结果后可以在init中传入的回调类中处理支付结果
      NKPayInfo结构说明
-      ```
+ ```
                NKPayInfo payInfo = new NKPayInfo();
-商品价格，单位为分
+               //商品价格，单位为分
                payInfo.setAmount(64800);
-     //价格与游戏货币的兑换比例，1元对应多少游戏货币
+               //价格与游戏货币的兑换比例，1元对应多少游戏货币
                payInfo.setExchangeRatio(100);
-     //游戏货币的名称
+               //游戏货币的名称
                payInfo.setMoneyName("钻石");
-     //游戏cp设置的充值透传参数
+               //游戏cp设置的充值透传参数
                payInfo.setExtra("extra");
-     //购买的产品id（如果有的话，没有可以不用设置）
+               //购买的产品id（如果有的话，没有可以不用设置）
                payInfo.setProductId("12345");
-    // 购买的产品名称
+               // 购买的产品名称
                payInfo.setProductName("648来一发");
-      ```
+  ```
 ###3.5 退出接口
 ``` 
 NKBaseSDK.getInstance().quit() 
