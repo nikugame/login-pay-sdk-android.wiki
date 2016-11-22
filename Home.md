@@ -403,6 +403,17 @@ NKBaseSDK.getInstance().roleLevelup(String roleID,String roleName,String roleLev
     2.NKDemo 下面的com.nkgame.demo.wxapi 为微信登录包，在配置时包名需改成项目包名+wxapi  
     WXEntryActivity.java文件复制到该包名下即可
     3.详情可参考：https://open.weixin.qq.com
+ 
+3.11 切换账号
+------------------------------------------
+```
+NKBaseSDK.getInstance().switchAccount(String lineID,String lineName)
+```
+参数说明：
+	lineID ：线服ID
+        lineName ：线服名称
+接口说明：
+     切换账号
 
 
 4 其他接口
