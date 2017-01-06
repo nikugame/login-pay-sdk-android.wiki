@@ -268,7 +268,7 @@ NKBaseSDK.getInstance().roleLevelup(String roleID,String roleName,String roleLev
 ```  
  接口说明： 角色升级后上传角色信息
 
-3.11 切换账号
+3.10 切换账号
 ------------------------------------------
 ```
 NKBaseSDK.getInstance().switchAccount(String lineID,String lineName)
